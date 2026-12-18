@@ -5,7 +5,6 @@ development, and macroeconomics — currently on how firms and production networ
 to trade and macroeconomic shocks, using administrative firm- and plant-level data from India.
 
 - 🌐 [cdevesh97.github.io](https://cdevesh97.github.io/)
-- 🎓 [Google Scholar](https://scholar.google.com/citations?user=PS_CX0AAAAAJ)
 - 💼 [LinkedIn](https://www.linkedin.com/in/deveshkchaurasia/)
 - 📫 cdeveshkumar@gmail.com
 
